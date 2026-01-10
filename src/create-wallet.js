@@ -19,7 +19,8 @@ let btcAddress = bitcoin.payments.p2pkh({
     network: network,
 }).address
 
-console.log("Carteira gerada")
-console.log("Endereço: ", btcAddress)
-console.log("Chave privada:", node.toWIF())
+console.log("Generated wallet")
+console.log("Address: ", btcAddress)
+console.log("Private key:", node.toWIF())
+
 console.log("Seed:", mnemonic)
