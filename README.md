@@ -12,4 +12,5 @@ Educational Bitcoin HD wallet generator using BIP32 and BIP39 on Bitcoin testnet
 ## Usage
 ```bash
 pnpm install
-node ".\create wallet.js"
+
+node ".\create-wallet.js"
